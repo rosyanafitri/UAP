@@ -1,4 +1,4 @@
-Finish 
+
 # Sistem Layanan Salon & Beauty Care
 
 Aplikasi desktop berbasis Java Swing untuk mengelola layanan Salon dan Beauty Care, mulai dari pemilihan treatment hingga reservasi pelanggan.
