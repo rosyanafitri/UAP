@@ -31,7 +31,7 @@ public class ReservationForm extends JFrame {
         title.setForeground(new Color(170, 100, 200));
 
         JTextField nameField = roundedField("Nama Pelanggan");
-        JComboBox<String> dateBox = roundedCombo(new String[]{"1","2","3","4","5","6","7","8","9","10","11","12","13","14","15"});
+        JComboBox<String> dateBox = roundedCombo(new String[]{"1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"});
         JComboBox<String> timeBox = roundedCombo(new String[]{"10:00","11:00","12:00","13:00","14:00","15:00","16:00","17:00"});
 
         RoundedButton saveBtn = new RoundedButton("Simpan Reservasi");
